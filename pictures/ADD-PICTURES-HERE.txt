@@ -1,0 +1,1 @@
+Add your 16 JPG pictures here, named 01.jpg through 16.jpg. Missing files are skipped.
